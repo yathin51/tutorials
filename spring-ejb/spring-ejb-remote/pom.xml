@@ -86,7 +86,7 @@
     </profiles>
 
     <properties>
-        <assertj.version>3.9.0</assertj.version>
+        <assertj.version>3.27.7</assertj.version>
         <cargo-maven2-plugin.version>1.6.1</cargo-maven2-plugin.version>
         <wildfly-maven-plugin.version>1.1.0.Alpha5</wildfly-maven-plugin.version>
     </properties>
