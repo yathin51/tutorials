@@ -51,7 +51,7 @@
     <properties>
         <dsiutils.version>2.6.0</dsiutils.version>
         <vavr.version>0.10.2</vavr.version>
-        <assertj.version>3.6.1</assertj.version>
+        <assertj.version>3.27.7</assertj.version>
     </properties>
 
 </project>
