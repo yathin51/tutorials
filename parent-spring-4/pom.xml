@@ -52,7 +52,7 @@
     </build>
 
     <properties>
-        <spring.version>4.3.27.RELEASE</spring.version>
+        <spring.version>6.1.21</spring.version>
         <cargo-maven2-plugin.version>1.6.1</cargo-maven2-plugin.version>
     </properties>
 

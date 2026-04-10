@@ -34,7 +34,7 @@
     </dependencies>
 
     <properties>
-        <org.assertj.core.version>3.9.0</org.assertj.core.version>
+        <org.assertj.core.version>3.27.7</org.assertj.core.version>
         <guava.version>27.0.1-jre</guava.version>
     </properties>
 
