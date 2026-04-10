@@ -69,11 +69,11 @@
         <commons-text.version>1.1</commons-text.version>
         <commons-beanutils.version>1.9.3</commons-beanutils.version>
         <commons-chain.version>1.2</commons-chain.version>
-        <assertj.version>3.6.2</assertj.version>
+        <assertj.version>3.27.7</assertj.version>
         <commons.dbutils.version>1.6</commons.dbutils.version>
         <xchart-version>3.5.2</xchart-version>
         <common-math3.version>3.6.1</common-math3.version>
-        <common-io.version>2.5</common-io.version>
+        <common-io.version>2.14.0</common-io.version>
     </properties>
 
 </project>
