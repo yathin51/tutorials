@@ -77,7 +77,7 @@
         <hibernate-jpa-2.1-api.version>1.0.0.Final</hibernate-jpa-2.1-api.version>
         <!-- delombok maven plugin -->
         <delombok-maven-plugin.version>1.18.10.0</delombok-maven-plugin.version>
-        <assertj-core.version>3.8.0</assertj-core.version>
+        <assertj-core.version>3.27.7</assertj-core.version>
     </properties>
 
 </project>
