@@ -148,15 +148,15 @@
     </build>
 
     <properties>
-        <kafka.version>2.0.0</kafka.version>
+        <kafka.version>4.2.0</kafka.version>
         <javapoet.version>1.10.0</javapoet.version>
         <reflections.version>0.9.11</reflections.version>
         <mockftpserver.version>2.7.1</mockftpserver.version>
         <functionaljava.version>4.8.1</functionaljava.version>
         <resilience4j.version>0.12.1</resilience4j.version>
         <protonpack.version>1.15</protonpack.version>
-        <commons-net.version>3.6</commons-net.version>
-        <assertj.version>3.6.2</assertj.version>
+        <commons-net.version>3.9.0</commons-net.version>
+        <assertj.version>3.27.7</assertj.version>
         <renjin.version>RELEASE</renjin.version>
         <rcaller.version>3.0</rcaller.version>
         <rserve.version>1.8.1</rserve.version>
