@@ -73,7 +73,7 @@
     </dependencies>
 
     <properties>
-        <assertj.version>3.6.1</assertj.version>
+        <assertj.version>3.27.7</assertj.version>
         <!-- instrumentation -->
         <javaassist.version>3.27.0-GA</javaassist.version>
         <sun.tools.version>1.8.0</sun.tools.version>

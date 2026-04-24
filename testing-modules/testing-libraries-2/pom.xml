@@ -129,7 +129,7 @@
         <system-lambda.version>1.0.0</system-lambda.version>
         <system-stubs.version>1.1.0</system-stubs.version>
         <junit.jupiter.version>5.6.2</junit.jupiter.version>
-        <assertj-core.version>3.16.1</assertj-core.version>
+        <assertj-core.version>3.27.7</assertj-core.version>
     </properties>
   
 </project>
