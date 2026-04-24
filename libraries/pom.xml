@@ -356,7 +356,7 @@
         <multiverse.version>0.7.0</multiverse.version>
         <cglib.version>3.2.7</cglib.version>
         <javatuples.version>1.2</javatuples.version>
-        <assertj.version>3.6.2</assertj.version>
+        <assertj.version>3.27.7</assertj.version>
         <javers.version>3.1.0</javers.version>
         <neuroph.version>2.92</neuroph.version>
         <serenity.version>1.9.26</serenity.version>
@@ -377,13 +377,13 @@
         <datanucleus-xml.version>5.0.0-release</datanucleus-xml.version>
         <datanucleus-jdo-query.version>5.0.2</datanucleus-jdo-query.version>
         <chronicle.version>3.6.4</chronicle.version>
-        <spring.version>4.3.8.RELEASE</spring.version>
+        <spring.version>6.1.21</spring.version>
         <spring-mock-mvc.version>3.0.3</spring-mock-mvc.version>
-        <quartz.version>2.3.0</quartz.version>
+        <quartz.version>2.5.2</quartz.version>
         <jool.version>0.9.12</jool.version>
         <maven-jar-plugin.version>3.0.2</maven-jar-plugin.version>
-        <commons-net.version>3.6</commons-net.version>
-        <commonsio.version>2.6</commonsio.version>
+        <commons-net.version>3.9.0</commons-net.version>
+        <commonsio.version>2.14.0</commonsio.version>
     </properties>
 
 </project>
