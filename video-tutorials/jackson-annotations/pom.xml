@@ -126,7 +126,7 @@
         <!-- testing -->
         <rest-assured.version>3.0.1</rest-assured.version>
         <rest-assured-json-schema-validator.version>3.0.0</rest-assured-json-schema-validator.version>
-        <assertj-core.version>3.6.1</assertj-core.version>
+        <assertj-core.version>3.27.7</assertj-core.version>
         <json-schema-validator.version>2.2.6</json-schema-validator.version>
         <json-path.version>3.0.1</json-path.version>
     </properties>
