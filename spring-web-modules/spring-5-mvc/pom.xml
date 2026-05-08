@@ -91,7 +91,7 @@
 
     <properties>
         <jayway-rest-assured.version>2.9.0</jayway-rest-assured.version>
-        <httpclient.version>4.5.8</httpclient.version>
+        <httpclient.version>4.5.14</httpclient.version>
         <start-class>com.baeldung.Spring5Application</start-class>
         <javafaker.version>0.18</javafaker.version>
     </properties>
