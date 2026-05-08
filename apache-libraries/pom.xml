@@ -199,7 +199,7 @@
         <avro.version>1.8.2</avro.version>
         <slf4j.version>1.7.25</slf4j.version>
         <beam.version>2.19.0</beam.version>
-        <assertj.version>3.9.0</assertj.version>
+        <assertj.version>3.27.7</assertj.version>
         <bval.version>1.1.2</bval.version>
         <javax.validation.validation-api.version>1.1.0.Final</javax.validation.validation-api.version>
         <meecrowave-junit.version>1.2.0</meecrowave-junit.version>
@@ -207,7 +207,7 @@
         <meecrowave-jpa.version>1.2.1</meecrowave-jpa.version>
         <meecrowave-core.version>1.2.1</meecrowave-core.version>
         <meecrowave-maven-plugin.version>1.2.1</meecrowave-maven-plugin.version>
-        <opennlp.opennlp-tools.version>1.8.4</opennlp.opennlp-tools.version>
+        <opennlp.opennlp-tools.version>2.5.9</opennlp.opennlp-tools.version>
         <pulsar-client.version>2.1.1-incubating</pulsar-client.version>
         <zookeeper.version>3.4.11</zookeeper.version>
         <curator.version>4.0.1</curator.version>
